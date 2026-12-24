@@ -4,8 +4,8 @@
     "source": "https://www.haproxy.org/download/"
   },
   "awslc": {
-    "current": "5.19.0",
+    "current": "4.4.0",
     "source": "https://github.com/aws/aws-lc/releases"
   },
-  "last_updated": "2026-12-23T18:35:02Z"
+  "last_updated": "2026-12-24T18:13:18Z"
 }
